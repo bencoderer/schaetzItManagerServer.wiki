@@ -8,3 +8,4 @@
     * connect to raspberry using putty <http://www.heise.de/download/product/putty-7016>
     * get ip address of the raspberry from the router website DHCP leases list
     * default credentials: pi / raspberry
+    * >sudo raspi-config
