@@ -1,22 +1,19 @@
-Schaetzer {
-    Id,
-    IdInOperatorDb,
-    OperatorKey,
-    NameUndAdresse,
-    Indate,
-    SentToServerDate,
-}
+	Schaetzer {
+		IdInOperatorDb,
+		OperatorKey,
+		NameUndAdresse,
+		Indate,
+		relations: Schaetzung ,
+		relations: SchaetzerSyncedToOperator 
+	}
 
-Schaetzung{
-   Schaetzer,
+	Schaetzung{
+	   Schaetzwert,
+	   Sortorder,
+	   Indate
+	}
 
-   Schaetzwert,
-   Indate
-}
-
-SchaetzerSyncedToOperator {
-   Schaetzer,
-
-   OperatorKey,
-   SentToOperatorDate,
-}
+	SchaetzerSyncedToOperator {
+	   OperatorKey,
+	   SentToOperatorDate,
+	}
