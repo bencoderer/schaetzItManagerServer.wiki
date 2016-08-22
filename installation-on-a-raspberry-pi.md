@@ -29,7 +29,7 @@
 4. install mysql
    1. `>sudo apt-get install mysql-server -y` (<http://www.och-group.de/2015/08/21/installation-von-mysql-auf-debian-8-jessie/>)
 
-4. install mongodb
+4. install mongodb <http://yannickloriot.com/2016/04/install-mongodb-and-node-js-on-a-raspberry-pi/>
    1. `>sudo apt-get update`
    2. `>sudo apt-get upgrade`
    3. `>sudo apt-get install mongodb-server`
