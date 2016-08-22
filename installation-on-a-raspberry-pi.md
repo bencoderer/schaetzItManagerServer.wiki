@@ -29,6 +29,12 @@
 4. install mysql
    1. `>sudo apt-get install mysql-server -y` (<http://www.och-group.de/2015/08/21/installation-von-mysql-auf-debian-8-jessie/>)
 
+4. install mongodb
+   1. `>sudo apt-get update`
+   2. `>sudo apt-get upgrade`
+   3. `>sudo apt-get install mongodb-server`
+   4. `>mongo`
+
 5. install strongloop
    1. http://loopback.io/getting-started/
    3. `>sudo chown -R $USER /usr/local` (enable install strongloop without sudo)
