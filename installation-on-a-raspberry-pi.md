@@ -47,4 +47,5 @@
    
 7. install strongloop production environment
    1. `>sudo sl-pm-install`
-   2. `>sudo sl-pm-install --systemd`
+   2. `>sudo sl-pm-install --systemd`d
+   3. start the service `> sudo systemctl start strong-pm`
