@@ -1,4 +1,4 @@
-## setup raspberry pi
+## setup raspberry pi "jessie"
 
 1. <http://www.andrewconnell.com/blog/setup-node-js-on-raspberry-pi-2-b>
     * download Raspbian Lite (<https://www.raspberrypi.org/downloads/raspbian/>)  
@@ -45,3 +45,6 @@
    * <https://github.com/npm/npm/wiki/Troubleshooting>
    * `>npm cache clean`
    
+7. install strongloop production environment
+   1. `>sudo sl-pm-install`
+   2. `>sudo sl-pm-install --systemd`
