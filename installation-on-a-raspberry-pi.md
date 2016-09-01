@@ -46,6 +46,7 @@
    * `>npm cache clean`
    
 7. install strongloop production environment
-   1. `>sudo sl-pm-install`
-   2. `>sudo sl-pm-install --systemd`d
+   1. `>sudo npm install -g strong-pm@5.1.0 --unsafe-perm`
+   2. `>sudo sl-pm-install --systemd`
    3. start the service `> sudo systemctl start strong-pm`
+   3. test the service is running `> sudo systemctl status strong-pm -l`
